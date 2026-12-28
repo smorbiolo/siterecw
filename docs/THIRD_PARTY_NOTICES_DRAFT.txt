@@ -1,0 +1,85 @@
+SITER ECW - THIRD PARTY NOTICES
+VERSAO: RASCUNHO INTERNO
+ROADMAP: R3.3
+
+ESTE DOCUMENTO NAO AUTORIZA DISTRIBUICAO OU PRODUCAO.
+
+1. COMPONENTE PRINCIPAL
+
+ecw2tiff v0.1.1
+Autor: Itamar Weiss
+Licenca declarada: MIT
+Fonte:
+https://github.com/itamarwe/ecw2tiff
+
+Texto original da licenca preservado em:
+docs/LICENSE-ecw2tiff-MIT
+
+O codigo proprio SITER ECW possui escolha de
+licenca MIT no aceite restrito de R1.6.4.
+Essa escolha nao relicencia componentes de terceiros.
+
+2. JPEG-ENCODER
+
+Componente: jpeg-encoder
+Versao: 0.6.1
+Licenca declarada:
+(MIT OR Apache-2.0) AND IJG
+
+Fonte:
+https://github.com/vstroebel/jpeg-encoder
+
+Evidencia IJG:
+https://github.com/vstroebel/jpeg-encoder/blob/v0.6.1/src/fdct.rs
+
+Atribuicao prevista para distribuicao de executavel:
+
+This software is based in part on the work of
+the Independent JPEG Group.
+
+Origem do codigo IJG:
+Thomas G. Lane e contribuidores.
+O arquivo fdct.rs tambem identifica modificacoes
+de libjpeg-turbo e respectivos direitos autorais.
+
+O uso de codigo derivado do IJG exige observar
+as condicoes de atribuicao, responsabilidade,
+preservacao de avisos e restricoes de publicidade
+especificadas no texto de origem.
+
+3. OUTRAS DEPENDENCIAS
+
+Consultar:
+docs/DEPENDENCY_INVENTORY.txt
+
+O inventario lista 13 crates previstas na
+configuracao de release com --no-default-features.
+
+As licencas de cada versao ainda precisam ser
+confrontadas com seus textos integrais e avisos.
+
+4. PENDENCIAS OBRIGATORIAS
+
+- Conferir textos integrais das licencas das crates.
+- Escolher e documentar alternativas de licenca
+  quando houver expressao OR.
+- Preservar avisos e direitos autorais exigidos.
+- Revisar obrigacoes do codigo IJG e libjpeg-turbo.
+- Auditar toolchain Rust, std e musl.
+- Obter evidencias reproduziveis da composicao
+  efetiva do executavel, quando disponiveis.
+- Avaliar riscos juridicos do formato e dos dados.
+- Validar pacote final antes de distribuicao.
+- Garantir que o contrato ECW-Drone seja aprovado.
+
+5. LIMITES
+
+Este documento e um rascunho de trabalho.
+Nao e uma SBOM certificada.
+Nao certifica conformidade juridica.
+Nao demonstra direitos sobre o formato ECW.
+Nao autoriza redistribuicao publica.
+Nao autoriza uso em producao.
+Nao concede aceite de integracao ECW-Drone.
+
+STATUS: PENDENTE DE VERIFICACAO.

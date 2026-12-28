@@ -1,0 +1,37 @@
+SITER ECW - BASELINE DO DECODIFICADOR
+
+Roadmap: R3.1
+Modulo responsavel: ECW
+VM operacional: Drone
+Escopo: prova de conceito, uso local
+
+Componente: ecw2tiff
+Versao: 0.1.1
+Origem: https://github.com/itamarwe/ecw2tiff
+Release: https://github.com/itamarwe/ecw2tiff/releases/tag/v0.1.1
+Executavel: /home/sig/siter-ecw/bin/ecw2tiff
+Arquitetura: Linux x86-64, binario estatico
+Tamanho: 942200 bytes
+SHA256: 0a359ed8ec621e325c65fc84f0950ee1a9adf885cc26da4eea5271a024fdb429
+
+Licenca original do componente: MIT
+Copyright original: 2026 Itamar Weiss
+Documento local: docs/LICENSE-ecw2tiff-MIT
+
+Licenca do codigo proprio SITER ECW: MIT
+Decisao documental: R1.6.4, aceite restrito
+
+LIMITES E PENDENCIAS
+
+- A instalacao nao equivale a homologacao operacional.
+- Dependencias de terceiros exigem avisos e licencas proprios.
+- O componente jpeg-encoder 0.6.1 declara condicoes IJG.
+- A auditoria do binario estatico e dos avisos nao esta encerrada.
+- Direitos externos relacionados ao formato ECW permanecem em analise.
+- Nao autorizado para distribuicao publica ou producao por este registro.
+- O SITER Drone continua responsavel por COG e publicacao.
+- Nenhum contrato ECW-Drone foi alterado neste bootstrap.
+
+Validacao operacional posterior: R3.2
+Licenciamento operacional posterior: R3.3
+Interface ECW-Drone posterior: R3.4
