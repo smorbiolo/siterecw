@@ -1,0 +1,89 @@
+SITER ECW - INVENTARIO PRELIMINAR DE DEPENDENCIAS
+
+Roadmap: R3.3
+Responsavel: ECW
+VM: Drone
+Classificacao: PRELIMINAR - NAO E SBOM CERTIFICADA
+
+COMPONENTE PRINCIPAL
+
+Nome: ecw2tiff
+Versao: 0.1.1
+Origem: https://github.com/itamarwe/ecw2tiff
+Tag de referencia: v0.1.1
+Licenca upstream declarada: MIT
+Binario local: bin/ecw2tiff
+SHA256:
+0a359ed8ec621e325c65fc84f0950ee1a9adf885cc26da4eea5271a024fdb429
+
+FONTES CONSULTADAS
+
+Cargo.toml:
+https://github.com/itamarwe/ecw2tiff/blob/v0.1.1/Cargo.toml
+Git blob: bcb066bc72406184a46015ff4b74a5011bebdb64
+
+Cargo.lock:
+https://github.com/itamarwe/ecw2tiff/blob/v0.1.1/Cargo.lock
+Git blob: a12aa9b8e88317b8b483f280d0a98bc33847cb22
+
+Receita de release:
+https://github.com/itamarwe/ecw2tiff/blob/v0.1.1/.github/workflows/release.yml
+
+Configuracao declarada:
+Target Linux x86_64-unknown-linux-musl
+Cargo release --no-default-features
+
+DEPENDENCIAS PREVISTAS NESSA CONFIGURACAO
+
+adler2          2.0.1
+cfg-if          1.0.4
+crc32fast       1.5.0
+crossbeam-deque 0.8.7
+crossbeam-epoch 0.9.20
+crossbeam-utils 0.8.22
+either          1.16.0
+flate2          1.1.9
+jpeg-encoder    0.6.1
+miniz_oxide     0.8.9
+rayon           1.12.0
+rayon-core      1.13.0
+simd-adler32    0.3.9
+
+Total: 13 crates previstas no fechamento transitivo.
+
+Componentes opcionais nao previstos nessa configuracao:
+turbojpeg, pyo3, webp.
+
+LICENCAS E AVISOS
+
+Licenca propria do codigo SITER ECW: MIT (R1.6.4).
+Licenca declarada do ecw2tiff: MIT.
+
+jpeg-encoder 0.6.1:
+(MIT OR Apache-2.0) AND IJG.
+
+Origem:
+https://github.com/vstroebel/jpeg-encoder/tree/v0.6.1
+
+Arquivo IJG relevante:
+https://github.com/vstroebel/jpeg-encoder/blob/v0.6.1/src/fdct.rs
+
+Atribuicao IJG e textos de licenca devem ser
+verificados e incluidos antes de distribuicao.
+
+LIMITES DESTA EVIDENCIA
+
+- O ELF instalado nao declara entradas DT_NEEDED.
+- A estrutura ELF e compativel com static PIE.
+- A lista deriva de fontes e configuracao da release.
+- O binario nao apresenta uma SBOM verificavel.
+- Nenhuma recompilacao local foi executada.
+- O fechamento nao inclui auditoria completa de
+  toolchain Rust, biblioteca padrao ou musl.
+- Licencas transitivas devem ser verificadas
+  individualmente contra as versoes identificadas.
+- Nao presumir direitos sobre formato ECW ou dados.
+- Nenhuma distribuicao ou producao esta autorizada.
+- Nao ha integracao ou contrato ECW-Drone aprovado.
+
+Proxima etapa: validar inventario e avisos legais.
